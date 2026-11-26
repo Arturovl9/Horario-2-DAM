@@ -156,13 +156,16 @@ const examenes = {
     // Programación de Servicios y Procesos
     PSP: [
         { fecha: '2026-10-30', hora: '18:45', titulo: 'Tema 1 - Programación Multiproceso\nTema 2 - Programación multihilo\nTema 3 - Comunicaciones en red', tipo: 'Teórico-práctico' },
+        { fecha: '2026-12-11', hora: '18:45', titulo: 'Recuperación\nTema 1 - Programación Multiproceso\nTema 2 - Programación multihilo\nTema 3 - Comunicaciones en red', tipo: 'Teórico-práctico' },
     ],
     
     // Acceso a Datos
     AD: [
         { fecha: '2026-10-19', hora: '16:25', titulo: 'Tema 1 - Persistencia y manejo de ficheros\nTema 2 - Acceso a bases de datos relacionales con JDBC', tipo: 'Teórico-práctico' },
         { fecha: '2026-11-30', hora: '15:30', titulo: 'Tema 3 - JPA transacciones consultas JPQL', tipo: 'Práctico' },
-        { fecha: '2026-12-1', hora: '15:30', titulo: 'Tema 3 - JPA transacciones consultas JPQL', tipo: 'Teórico' }
+        { fecha: '2026-12-1', hora: '15:30', titulo: 'Tema 3 - JPA transacciones consultas JPQL', tipo: 'Teórico' },
+        { fecha: '2026-12-10', hora: '15:30', titulo: 'Recuperación\nTema 1 - Persistencia y manejo de ficheros\nTema 2 - Acceso a bases de datos relacionales con JDBC', tipo: 'Teórico' },
+        { fecha: '2026-12-14', hora: '15:30', titulo: 'Recuperación\nTema 1 - Persistencia y manejo de ficheros\nTema 2 - Acceso a bases de datos relacionales con JDBC', tipo: 'Práctico' }
     ],
     
     // Desarrollo de Interfaces
@@ -188,7 +191,8 @@ const examenes = {
     // Proyecto Intermodular
     PI: [
         { fecha: '2026-10-01', hora: '17:20', titulo: 'Tema 1 - ¿Qué es un Proyecto?', tipo: 'Teórico-práctico' },
-        { fecha: '2026-10-22', hora: '17:20', titulo: 'Tema 2 - Gestión Clásica-Tradicional', tipo: 'Teórico-práctico' }
+        { fecha: '2026-10-22', hora: '17:20', titulo: 'Tema 2 - Gestión Clásica-Tradicional', tipo: 'Teórico-práctico' },
+        { fecha: '2026-12-03', hora: '17:20', titulo: 'Tema 3 - Fundamentos de Metodologías Ágiles\nTema 4 - Scrum', tipo: 'Teórico-práctico' }
     ],
     
     // Optativa -  Desarrollo de Aplicaciones Web con Angular
