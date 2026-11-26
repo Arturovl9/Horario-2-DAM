@@ -824,7 +824,7 @@ html.popup-abierto body { padding-right: calc(16px + var(--ancho-barra, 0px)); }
 }
 
 /* ---------- ≤ 900px · Tablet ---------- */
-@media (max-width: 900px) {
+@media (max-width: 999px) {
     /* Leyenda: los grupos pasan a ocupar todo el ancho */
     .leyenda { grid-template-columns: 1fr; }
     .leyenda-items { grid-template-columns: repeat(2, 1fr); }
