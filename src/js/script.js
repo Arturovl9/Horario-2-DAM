@@ -156,7 +156,7 @@ const examenes = {
     // Programación de Servicios y Procesos
     PSP: [
         { fecha: '2026-10-30', hora: '18:45', titulo: 'Tema 1 - Programación Multiproceso\nTema 2 - Programación multihilo\nTema 3 - Comunicaciones en red', tipo: 'Teórico-práctico' },
-        { fecha: '2026-12-11', hora: '18:45', titulo: 'Recuperación\nTema 1 - Programación Multiproceso\nTema 2 - Programación multihilo\nTema 3 - Comunicaciones en red', tipo: 'Teórico-práctico' },
+        { fecha: '2026-12-11', hora: '18:45', titulo: 'Recuperación\nTema 1 - Programación Multiproceso\nTema 2 - Programación multihilo\nTema 3 - Comunicaciones en red', tipo: 'Práctico' },
     ],
     
     // Acceso a Datos
@@ -173,7 +173,7 @@ const examenes = {
         { fecha: '2026-10-27', hora: '16:25', titulo: 'Tema 1 - Interfaces con editores visuales', tipo: 'Teórico-práctico' },
         { fecha: '2026-11-25', hora: '16:25', titulo: 'Tema 2 - Interfaces basadas en XML', tipo: 'Teórico-práctico' },
         { fecha: '2026-12-09', hora: '16:25', titulo: 'Tema 3 - Componentes visuales', tipo: 'Teórico-práctico' },
-        { fecha: '2026-12-16', hora: '16:25', titulo: 'Final (Tema 1, 2 y 3)', tipo: 'Teórico-práctico' },
+        { fecha: '2026-12-18', hora: '16:25', titulo: 'Final (Tema 1, 2 y 3)', tipo: 'Teórico-práctico' },
         { fecha: '2027-01-27', hora: '16:25', titulo: 'Tema 4 - Usabilidad de interfaces', tipo: 'Teórico-práctico' },
         { fecha: '2027-02-17', hora: '16:25', titulo: 'Tema 5 - Informes y Final', tipo: 'Teórico-práctico' }
     ],
@@ -192,7 +192,8 @@ const examenes = {
     PI: [
         { fecha: '2026-10-01', hora: '17:20', titulo: 'Tema 1 - ¿Qué es un Proyecto?', tipo: 'Teórico-práctico' },
         { fecha: '2026-10-22', hora: '17:20', titulo: 'Tema 2 - Gestión Clásica-Tradicional', tipo: 'Teórico-práctico' },
-        { fecha: '2026-12-03', hora: '17:20', titulo: 'Tema 3 - Fundamentos de Metodologías Ágiles\nTema 4 - Scrum', tipo: 'Teórico-práctico' }
+        { fecha: '2026-12-03', hora: '17:20', titulo: 'Tema 3 - Fundamentos de Metodologías Ágiles\nTema 4 - Scrum', tipo: 'Teórico-práctico' },
+        { fecha: '2026-12-03', hora: '17:20', titulo: 'Final (Tema 1, 2, 3 y 4)', tipo: 'Práctico' }
     ],
     
     // Optativa -  Desarrollo de Aplicaciones Web con Angular
