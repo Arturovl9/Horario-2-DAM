@@ -6,19 +6,16 @@
         <title>Asignaturas y Siglas</title>
         <link rel="icon" type="image/png" href="img/iconoPestanana.png">
         <link rel="stylesheet" href="css/styles.css">
+        <link rel="stylesheet" href="css/tema-oscuro.css">
+        <!-- Componentes (theme-toggle primero: aplica el tema guardado antes de pintar) -->
+        <script src="components/theme-toggle.js"></script>
+        <script src="components/classroom-button.js"></script>
+        <script src="components/app-header.js"></script>
     </head>
     <body>
 
         <div class="horario-container">
-            <header>
-                <nav>
-                    <ul>
-                        <li><a href="../index.html">Horario</a></li>
-                        <li><a href="asignaturas.html">Asignatura/Siglas</a></li>
-                        <li><a href="examenes.html">Calendario Exámenes</a></li>
-                    </ul>
-                </nav>
-            </header>
+            <app-header></app-header>
 
             
             <!-- Estructura del Popup (fuera de la tabla) -->

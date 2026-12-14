@@ -1,0 +1,193 @@
+/* ==========================================================================
+   MODO NOCHE
+   Se carga DESPUÉS de styles.css y solo actúa cuando <html data-theme="dark">
+   (lo pone el botón <theme-toggle>). No modifica nada del modo claro.
+   ========================================================================== */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+
+    /* Menú y botones (los componentes leen estas variables) */
+    --nav-bg: rgba(30, 41, 59, 0.85);
+    --nav-borde: rgba(255, 255, 255, 0.10);
+    --nav-brillo: rgba(255, 255, 255, 0.06);
+    --nav-texto: #7dd3fc;
+    --nav-hover-bg: #0284c7;
+    --nav-hover-texto: #ffffff;
+    --nav-activo-bg: rgba(125, 211, 252, 0.16);
+
+    /* Asignaturas: mismos tonos, versión profunda para fondo oscuro.
+       (Festivos y Boletín se dejan como están: tienen que destacar.) */
+    --IPGS: #1e4fa0;
+    --AD: #0f766e;
+    --DI: #9a4a12;
+    --PI: #6d3fb0;
+    --PMDM: #8a6a05;
+    --PSP: #a3304f;
+    --SGE: #0e6a9b;
+    --OPT: #3f8a72;
+    --IPE-II: #1d7a3f;
+    --color-recreo: rgba(30, 41, 59, 0.6);
+}
+
+/* ---------- Base ---------- */
+html[data-theme="dark"] body { color: #e2e8f0; }
+html[data-theme="dark"] body::before { background: rgba(2, 6, 23, 0.55); }
+
+html[data-theme="dark"] .horario-container {
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.84) 0%, rgba(15, 23, 42, 0.76) 100%);
+    border-color: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+html[data-theme="dark"] h1 { color: #f1f5f9; }
+html[data-theme="dark"] .subtitle { color: #94a3b8; }
+html[data-theme="dark"] .trimestre-titulo { color: #f1f5f9; border-bottom-color: rgba(255, 255, 255, 0.14); }
+
+/* ---------- Tablas (Horario y Asignaturas) ---------- */
+html[data-theme="dark"] .horario-table,
+html[data-theme="dark"] .siglas-table {
+    background: rgba(15, 23, 42, 0.55);
+    border-color: rgba(255, 255, 255, 0.10);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+html[data-theme="dark"] .horario-table th,
+html[data-theme="dark"] .horario-table td,
+html[data-theme="dark"] .siglas-table th,
+html[data-theme="dark"] .siglas-table td { border-color: rgba(255, 255, 255, 0.08); }
+
+html[data-theme="dark"] .horario-table th,
+html[data-theme="dark"] .siglas-table th { background: rgba(30, 41, 59, 0.9); color: #e2e8f0; }
+
+html[data-theme="dark"] .time-slot { background: rgba(30, 41, 59, 0.7); color: #cbd5e1; }
+
+html[data-theme="dark"] .recreo-row td {
+    background: rgba(30, 41, 59, 0.6);
+    border-color: rgba(148, 163, 184, 0.35);
+    color: #94a3b8;
+}
+
+/* Texto de cada asignatura: el pastel original sobre el fondo profundo */
+html[data-theme="dark"] .IPGS   { color: #dbeafe; }
+html[data-theme="dark"] .AD     { color: #ccfbf1; }
+html[data-theme="dark"] .DI     { color: #ffedd5; }
+html[data-theme="dark"] .PMDM   { color: #fef9c3; }
+html[data-theme="dark"] .PSP    { color: #ffe4e6; }
+html[data-theme="dark"] .SGE    { color: #e0f2fe; }
+html[data-theme="dark"] .PI     { color: #f3e8ff; }
+html[data-theme="dark"] .IPE-II { color: #dcfce7; }
+html[data-theme="dark"] .OPT    { color: #e6fbf1; }
+
+html[data-theme="dark"] .horario-table td:not(.time-slot):hover,
+html[data-theme="dark"] .siglas-table tbody td:hover { filter: brightness(1.2); }
+
+/* ---------- Vista móvil del horario ---------- */
+html[data-theme="dark"] .dia-bloque { background: rgba(15, 23, 42, 0.55); border-color: rgba(255, 255, 255, 0.10); }
+html[data-theme="dark"] .dia-titulo { background: rgba(30, 41, 59, 0.9); color: #f1f5f9; border-bottom-color: rgba(255, 255, 255, 0.10); }
+html[data-theme="dark"] .franja { border-top-color: rgba(255, 255, 255, 0.08); }
+html[data-theme="dark"] .franja-hora { color: #cbd5e1; }
+
+/* ---------- Calendario de exámenes ---------- */
+html[data-theme="dark"] .leyenda {
+    background: rgba(15, 23, 42, 0.6);
+    border-color: rgba(255, 255, 255, 0.10);
+    color: #cbd5e1;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+html[data-theme="dark"] .leyenda-titulo { color: #94a3b8; }
+html[data-theme="dark"] .leyenda-titulo::after { background: rgba(255, 255, 255, 0.12); }
+
+html[data-theme="dark"] .semana-bloque {
+    background: rgba(15, 23, 42, 0.6);
+    border-color: rgba(255, 255, 255, 0.10);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+html[data-theme="dark"] .semana-titulo { background: rgba(30, 41, 59, 0.9); color: #f1f5f9; border-bottom-color: #38bdf8; }
+html[data-theme="dark"] .semana-fechas { background: rgba(30, 41, 59, 0.6); color: #7dd3fc; border-bottom-color: rgba(255, 255, 255, 0.10); }
+html[data-theme="dark"] .semana-cuerpo {
+    background-image: repeating-linear-gradient(to bottom, transparent 0 calc(var(--fila) - 1px), rgba(148, 163, 184, 0.16) calc(var(--fila) - 1px) var(--fila));
+}
+html[data-theme="dark"] .hora-label { color: #94a3b8; }
+
+html[data-theme="dark"] .examen-bloque,
+html[data-theme="dark"] .festivo-bloque,
+html[data-theme="dark"] .boletin-bloque {
+    outline-color: rgba(255, 255, 255, 0.22);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- Popups ---------- */
+html[data-theme="dark"] .overlay {
+    background:
+        radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.16), transparent 55%),
+        rgba(2, 6, 23, 0.5);
+}
+html[data-theme="dark"] .popup {
+    background: rgba(15, 23, 42, 0.93);
+    border-color: rgba(255, 255, 255, 0.10);
+    box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+        0 30px 80px -20px rgba(0, 0, 0, 0.8);
+}
+
+html[data-theme="dark"] .popup h2 {
+    color: #f8fafc;
+    background-image:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 60%),
+        linear-gradient(0deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0));
+}
+html[data-theme="dark"] .popup h2::before,
+html[data-theme="dark"] .popup h2::after { background: rgba(255, 255, 255, 0.09); }
+
+html[data-theme="dark"] .cerrar {
+    color: #f1f5f9;
+    background: rgba(15, 23, 42, 0.45);
+    border-color: rgba(255, 255, 255, 0.18);
+}
+html[data-theme="dark"] .cerrar:hover { background: rgba(15, 23, 42, 0.8); }
+
+html[data-theme="dark"] .popup-profesor,
+html[data-theme="dark"] .popup-examen-profesor { background: rgba(51, 65, 85, 0.6); color: #e2e8f0; }
+
+/* Icono de persona claro (el original es oscuro) */
+html[data-theme="dark"] .popup-profesor::before,
+html[data-theme="dark"] .popup-examen-profesor::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f1f5f9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='9' r='3.2'/%3E%3Cpath d='M5.5 19c1-3.2 3.6-4.6 6.5-4.6s5.5 1.4 6.5 4.6'/%3E%3C/svg%3E");
+}
+
+html[data-theme="dark"] .examen,
+html[data-theme="dark"] .popup-examen-tema {
+    background: color-mix(in srgb, var(--popup-color, #475569) 24%, rgba(15, 23, 42, 0.9));
+    border-color: color-mix(in srgb, var(--popup-color, #475569) 60%, rgba(15, 23, 42, 0.9));
+}
+html[data-theme="dark"] .examen::before { filter: saturate(1.3) brightness(1.7); }
+html[data-theme="dark"] .examen strong { color: #f1f5f9; }
+html[data-theme="dark"] .examen.pasado strong { text-decoration-color: rgba(241, 245, 249, 0.4); }
+html[data-theme="dark"] .examen:hover { box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.6); }
+html[data-theme="dark"] .examen-fecha { color: #cbd5e1; }
+html[data-theme="dark"] .examen-fecha::before { background-color: #94a3b8; }
+html[data-theme="dark"] .examen-tipo {
+    color: #e2e8f0;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.12);
+}
+html[data-theme="dark"] .examen-tag { color: #86efac; background: rgba(34, 197, 94, 0.18); }
+
+html[data-theme="dark"] .popup-examen-tema { color: #e2e8f0; }
+html[data-theme="dark"] .popup-examen-tema::before { color: #94a3b8; }
+
+html[data-theme="dark"] .sin-examenes { color: #94a3b8; border-color: rgba(255, 255, 255, 0.14); }
+
+html[data-theme="dark"] #popup-examenes { scrollbar-color: #475569 transparent; }
+html[data-theme="dark"] #popup-examenes::-webkit-scrollbar-thumb { background: #475569; border-color: #0f172a; }
+html[data-theme="dark"] #popup-examenes::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+/* Fallback sin transparencia: que el texto siga leyéndose bien */
+@media (prefers-reduced-transparency: reduce) {
+    html[data-theme="dark"] .horario-container { background: rgba(15, 23, 42, 0.95); }
+    html[data-theme="dark"] .popup { background: rgba(15, 23, 42, 0.98); }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    html[data-theme="dark"] .horario-container { background: rgba(15, 23, 42, 0.94); }
+    html[data-theme="dark"] .popup { background: rgba(15, 23, 42, 0.98); }
+}

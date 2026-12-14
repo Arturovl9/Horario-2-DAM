@@ -6,19 +6,16 @@
         <title>Horario 2º DAM</title>
         <link rel="icon" type="image/png" href="src/img/iconoPestanana.png">
         <link rel="stylesheet" href="src/css/styles.css">
+        <link rel="stylesheet" href="src/css/tema-oscuro.css">
+        <!-- Componentes (theme-toggle primero: aplica el tema guardado antes de pintar) -->
+        <script src="src/components/theme-toggle.js"></script>
+        <script src="src/components/classroom-button.js"></script>
+        <script src="src/components/app-header.js"></script>
     </head>
     <body>
 
         <div class="horario-container">
-            <header>
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Horario</a></li>
-                        <li><a href="src/asignaturas.html">Asignatura/Siglas</a></li>
-                        <li><a href="src/examenes.html">Calendario Exámenes</a></li>
-                    </ul>
-                </nav>
-            </header>
+            <app-header></app-header>
 
             <h1>Horario DAM</h1>
             <p class="subtitle">2º AÑO </p>
